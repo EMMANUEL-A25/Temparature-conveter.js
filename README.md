@@ -11,14 +11,6 @@ CSS3
 JavaScript (ES6+)
 
 
-Project List
-
-
-
-
-[Temperature Converter] - [Link to Project]
-
-
  
  
 How to Run a Project
